@@ -1,6 +1,6 @@
 # Smart Vehicle  Accident Detection & Alert System 🚗📡
 
-![Prototype Setup](image/Prototype.jpeg)
+![Prototype Setup](prototype-setup.jpg)
 
 An Arduino-based IoT safety system that detects vehicle accidents and automatically sends emergency alerts containing GPS coordinates using GSM communication.
 
